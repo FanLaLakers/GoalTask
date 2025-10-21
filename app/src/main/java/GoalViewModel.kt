@@ -20,7 +20,7 @@ class GoalViewModel(application: Application) : AndroidViewModel(application) {
             val data = gson.fromJson(json, GoalData::class.java)
             goalDataLiveData.postValue(data)
         } else {
-            goalDataLiveData.postValue(GoalData()) // пустые данные
+            goalDataLiveData.postValue(GoalData())
         }
     }
 
